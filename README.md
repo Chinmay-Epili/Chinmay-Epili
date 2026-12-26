@@ -18,7 +18,7 @@ Welcome to my GitHub corner! I'm Chinmay, someone who loves exploring technology
 
 My tech stack is growing as I learn!
 
-<!-- Add your technologies here as you explore them -->🎯 My Goals
+🎯 My Goals
 
 - Learn programming and development.
 - Build exciting projects.
@@ -39,6 +39,6 @@ My tech stack is growing as I learn!
 
 🤝 Let's Connect!
 
-Thanks for visiting my profile! Feel free to explore my repositories and follow my journey.
+""GitHub" (https://img.shields.io/badge/GitHub-Chinmay--Epili-black?style=for-the-badge&logo=github)" (https://github.com/Chinmay-Epili)
 
 ⭐ Keep Learning. Keep Building. Keep Growing.

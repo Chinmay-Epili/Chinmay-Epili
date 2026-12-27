@@ -96,7 +96,7 @@ Here are some of the projects I've been working on or exploring.
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">🛠️ SchoolFix</h3>
+      <h3 align="center">🛠️ CampusDesk</h3>
       <p align="center">
         A school-focused complaint and suggestion management platform.
       </p>

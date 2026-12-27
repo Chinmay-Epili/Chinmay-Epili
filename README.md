@@ -104,8 +104,8 @@ Here are some of the projects I've been working on or exploring.
         <strong>Web Development • Database</strong>
       </p>
       <p align="center">
-        <a href="https://vaibhave-29.github.io/SchoolFix/">
-          <img src="https://img.shields.io/badge/Visit_Project-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit SchoolFix">
+        <a href="https://kvag-campusdesk.onrender.com/">
+          <img src="https://img.shields.io/badge/Visit_Project-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit CampusDesk">
         </a>
       </p>
     </td>

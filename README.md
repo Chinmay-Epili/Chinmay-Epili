@@ -25,18 +25,7 @@ My tech journey has just begun. More technologies coming soon!
 - 🌍 Explore open-source contributions.
 - 📈 Improve my skills every day.
 
----
 
-📊 GitHub Statistics
-
-<p align="left">
-  <img src="https://img.shields.io/github/followers/Chinmay-Epili?style=for-the-badge&logo=github&label=Followers&color=blue" />
-  <img src="https://img.shields.io/github/stars/Chinmay-Epili?style=for-the-badge&logo=github&label=Total%20Stars&color=yellow" />
-</p><p align="left">
-  <a href="https://github.com/Chinmay-Epili?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-My_Repositories-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>---
 
 🌐 Connect With Me
 

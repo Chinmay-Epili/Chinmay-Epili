@@ -1,50 +1,59 @@
-# 👋 Hey, I'm CHINMAY EPILI!
+👋 Hey, I'm CHINMAY EPILI!
 
-### 🚀 Curious Mind | Future Developer | Tech Enthusiast
+🚀 Curious Mind | Aspiring Developer | Tech Enthusiast
 
-Welcome to my GitHub corner! I'm passionate about exploring technology, learning new skills, and turning ideas into reality.
+Welcome to my GitHub profile! I'm Chinmay, passionate about technology, exploring new ideas, and learning how to turn them into reality.
 
 ---
 
-### 🧑‍💻 About Me
+🧑‍💻 About Me
 
-- 🌱 Exploring programming and technology.
-- 💡 Interested in coding and problem-solving.
+- 🌱 Currently exploring programming and technology.
+- 💡 Interested in coding, innovation, and problem-solving.
 - 🎮 Gaming enthusiast.
-- 📚 Always learning and improving.
-- 🎯 Focused on building meaningful projects.
+- 📚 Always curious to learn something new.
+- 🎯 Working towards becoming a skilled developer.
 
-### 🛠️ Technologies & Tools
+🛠️ Technologies & Tools
 
-Currently expanding my tech stack. More coming soon!
+My tech journey has just begun. More technologies coming soon!
 
-### 🎯 My Goals
+🎯 My Goals
 
-- Learn programming and development.
-- Build exciting projects.
-- Contribute to open-source communities.
-- Never stop learning.
-
----
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Chinmay-Epili&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chinmay-Epili&layout=compact&theme=tokyonight&hide_border=true)
+- 🚀 Learn programming and development.
+- 💻 Build exciting projects.
+- 🌍 Explore open-source contributions.
+- 📈 Improve my skills every day.
 
 ---
 
-### 🌐 Connect With Me
+📊 GitHub Statistics
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chinmay-Epili)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chinmay-epili-10b134428)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/Chinmay_E01/)
+<p align="left">
+  <img src="https://img.shields.io/github/followers/Chinmay-Epili?style=for-the-badge&logo=github&label=Followers&color=blue" />
+  <img src="https://img.shields.io/github/stars/Chinmay-Epili?style=for-the-badge&logo=github&label=Total%20Stars&color=yellow" />
+</p><p align="left">
+  <a href="https://github.com/Chinmay-Epili?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My_Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>---
 
----
+🌐 Connect With Me
 
-### ⚡ My Motto
+<p align="left">
+  <a href="https://github.com/Chinmay-Epili">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/chinmay-epili-10b134428">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/Chinmay_E01/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>---
 
-> "Great things are done by a series of small things brought together."
+⚡ My Motto
 
-⭐ **Keep Learning. Keep Building. Keep Growing.**
+«"Great things are done by a series of small things brought together."»
+
+⭐ Keep Learning. Keep Building. Keep Growing.

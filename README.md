@@ -2,13 +2,13 @@
 
 🚀 Curious Mind | Future Developer | Tech Enthusiast
 
-Welcome to my GitHub corner! I'm Chinmay, someone who loves exploring technology, learning new things, and turning ideas into reality.
+Welcome to my GitHub corner! I'm Chinmay, passionate about exploring technology, learning new skills, and turning ideas into reality.
 
 ---
 
 🧑‍💻 About Me
 
-- 🌱 Currently exploring the world of programming and technology.
+- 🌱 Currently exploring programming and technology.
 - 💡 Interested in coding, problem-solving, and innovation.
 - 🎮 Gaming enthusiast.
 - 📚 Always learning and improving.
@@ -16,11 +16,11 @@ Welcome to my GitHub corner! I'm Chinmay, someone who loves exploring technology
 
 🛠️ Technologies & Tools
 
-My tech stack is growing as I learn!
+Currently expanding my tech stack. More coming soon!
 
 🎯 My Goals
 
-- Learn programming and development.
+- Master programming and development.
 - Build exciting projects.
 - Contribute to open-source communities.
 - Never stop learning.
@@ -33,12 +33,16 @@ My tech stack is growing as I learn!
 
 ---
 
-⚡ A Little Reminder
+🌐 Connect With Me
+
+""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Chinmay-Epili)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/chinmay-epili-10b134428)
+""Instagram" (https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" (https://www.instagram.com/Chinmay_E01/)
+
+---
+
+⚡ My Motto
 
 «"Great things are done by a series of small things brought together."»
-
-🤝 Let's Connect!
-
-""GitHub" (https://img.shields.io/badge/GitHub-Chinmay--Epili-black?style=for-the-badge&logo=github)" (https://github.com/Chinmay-Epili)
 
 ⭐ Keep Learning. Keep Building. Keep Growing.

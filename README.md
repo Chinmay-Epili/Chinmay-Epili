@@ -1,228 +1,237 @@
- <!-- 🎮 CHINMAY EPILI | GITHUB PROFILE README -->
+ <!-- CHINMAY EPILI | DEVELOPER PROFILE -->
 
-<!-- ==================== PROFILE BANNER ==================== -->
+<div align="center">
 
-<p align="center">
-  <img src="assets/profile-banner.png" alt="CHINMAY EPILI - Learn Build Play" width="100%">
-</p>
+  <img src="assets/profile-banner.png" width="100%" alt="CHINMAY EPILI">
 
-<!-- ==================== TYPING ANIMATION ==================== -->
+  <br><br>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+world!;Learning+Today%2C+Building+Tomorrow!;Exploring+Technology+%26+Innovation;Turning+Ideas+Into+Projects!" alt="Typing SVG">
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=HELLO%2C+WORLD!;I'M+CHINMAY+EPILI;DEVELOPER+IN+PROGRESS;BUILDING+THE+FUTURE%2C+ONE+PROJECT+AT+A+TIME" alt="Introduction">
 
-<!-- ==================== INTRODUCTION ==================== -->
+  <br>
 
-<h1 align="center">👾 HEY THERE, I'M CHINMAY EPILI!</h1>
+  <h1>CHINMAY EPILI</h1>
 
-<h3 align="center">
-  💻 Aspiring Developer | 🎮 Gaming Enthusiast | 🚀 Technology Explorer
-</h3>
+  <h3>Building Ideas Into Reality.</h3>
 
-<p align="center">
-  <em>Curious mind. Creative ideas. Endless possibilities.</em>
-</p>
+  <p>
+    <code>TECHNOLOGY</code>
+    <code>DEVELOPMENT</code>
+    <code>GAMING</code>
+    <code>INNOVATION</code>
+  </p>
 
-<p align="center">
-  <strong>LEARN • BUILD • PLAY</strong>
-</p>
+  <br>
 
----
+  <a href="https://github.com/Chinmay-Epili">
+    <img src="https://img.shields.io/badge/GitHub-My_Profile-111827?style=for-the-badge&logo=github&logoColor=00E5FF">
+  </a>
 
-<!-- ==================== ABOUT ME ==================== -->
+  <a href="https://www.linkedin.com/in/chinmay-epili-10b134428">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=00E5FF">
+  </a>
 
-## 👨‍💻 About Me
-
-Hello! I'm **CHINMAY EPILI**, a student and technology enthusiast passionate about exploring the world of programming, software development and innovation.
-
-I'm currently developing my programming skills, experimenting with new technologies and turning creative ideas into practical projects.
-
-- 🌱 Continuously learning programming and development.
-- 💡 Interested in AI, automation and innovative technologies.
-- 🛠️ Building websites and experimenting with software projects.
-- 🎮 Gaming enthusiast who enjoys exploring virtual worlds.
-- 🧠 Interested in problem-solving and creative thinking.
-- 🚀 Focused on learning, improving and building something meaningful.
-
-> "Every expert was once a beginner."
+</div>
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+## `01` — THE DEVELOPER
 
-## ⚡ Technologies & Tools
+I'm **CHINMAY EPILI**, a student, aspiring developer and technology enthusiast.
 
-### 💻 Languages
+I enjoy exploring how technology works, experimenting with new ideas and creating digital projects.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python" alt="Programming Languages">
-</p>
+My journey is about more than just writing code. It's about understanding problems, discovering solutions and continuously improving.
 
-### 🛠️ Development & Tools
+- Exploring software and web development.
+- Experimenting with AI and automation.
+- Building practical digital experiences.
+- Learning through real-world projects.
+- Combining creativity with technology.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,supabase,sqlite,netlify,render" alt="Development Tools">
-</p>
-
-### 🔍 Currently Exploring
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,typescript,linux" alt="Technologies to Explore">
-</p>
+> **Think. Experiment. Create. Repeat.**
 
 ---
 
-<!-- ==================== FEATURED PROJECTS ==================== -->
+## `02` — TECHNOLOGY ARSENAL
 
-## 🚀 Featured Projects
+The technologies and tools I use while exploring and developing projects.
 
-Here are some of the projects I've been working on or exploring.
+<div align="center">
+
+  ### PROGRAMMING
+
+  <img src="https://skillicons.dev/icons?i=html,css,js,python" alt="Programming">
+
+  <br><br>
+
+  ### DEVELOPMENT ENVIRONMENT
+
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,nodejs" alt="Development">
+
+  <br><br>
+
+  ### DATABASE & DEPLOYMENT
+
+  <img src="https://skillicons.dev/icons?i=supabase,sqlite,netlify,render" alt="Database and Deployment">
+
+</div>
+
+---
+
+## `03` — SELECTED PROJECTS
+
+A collection of ideas, experiments and digital products.
 
 <table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🌌 YourUniverse</h3>
-      <p align="center">
-        A gaming-focused platform designed to bring games and gaming experiences together.
-      </p>
-      <p align="center">
-        <strong>Gaming • Web Development</strong>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Chinmay-Epili">
-          <img src="https://img.shields.io/badge/View_Projects-181717?style=for-the-badge&logo=github" alt="View Projects">
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🛠️ CampusDesk</h3>
-      <p align="center">
-        A school-focused complaint and suggestion management platform.
-      </p>
-      <p align="center">
-        <strong>Web Development • Database</strong>
-      </p>
-      <p align="center">
-        <a href="https://kvag-campusdesk.onrender.com/">
-          <img src="https://img.shields.io/badge/Visit_Project-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit CampusDesk">
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🤖 NOVA AI</h3>
-      <p align="center">
-        An experimental personal AI assistant website exploring intelligent digital experiences.
-      </p>
-      <p align="center">
-        <strong>Artificial Intelligence • Web Development</strong>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Chinmay-Epili">
-          <img src="https://img.shields.io/badge/View_Projects-181717?style=for-the-badge&logo=github" alt="View Projects">
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🔬 Science 10 by CHINMAY</h3>
-      <p align="center">
-        An educational website focused on making Class 10 Science learning more interactive.
-      </p>
-      <p align="center">
-        <strong>Education • Web Development</strong>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Chinmay-Epili">
-          <img src="https://img.shields.io/badge/View_Projects-181717?style=for-the-badge&logo=github" alt="View Projects">
-        </a>
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>01. YOURUNIVERSE</h3>
+
+A gaming-focused digital platform built around discovering games and creating a connected gaming experience.
+
+**Focus:** Gaming · Web Development
+
+<a href="https://github.com/Chinmay-Epili">
+  Explore Projects →
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02. CAMPUSDESK</h3>
+
+A school-focused complaint and suggestion management platform designed to make communication and issue management easier.
+
+**Focus:** Web Development · Database
+
+<a href="https://kvag-campusdesk.onrender.com/">
+  Visit Website →
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>03. NOVA AI</h3>
+
+An experimental personal AI assistant concept focused on creating an intelligent and interactive digital experience.
+
+**Focus:** AI · Web Development
+
+<a href="https://github.com/Chinmay-Epili">
+  Explore Projects →
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04. SCIENCE 10</h3>
+
+An educational web project designed to make Class 10 Science learning more accessible and interactive.
+
+**Focus:** Education · Web Development
+
+<a href="https://github.com/Chinmay-Epili">
+  Explore Projects →
+</a>
+
+</td>
+</tr>
 </table>
 
-<p align="center">
-  <em>More experiments, ideas and projects coming soon!</em>
-</p>
+<div align="center">
+
+  <i>More ideas are being transformed into projects.</i>
+
+</div>
 
 ---
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
+## `04` — GITHUB ANALYTICS
 
-## 📊 GitHub Statistics
+<div align="center">
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Chinmay-Epili&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chinmay-Epili&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
-</p>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chinmay-Epili&theme=tokyonight" alt="GitHub Profile Summary">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Chinmay-Epili&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak">
-</p>
+  <br><br>
 
----
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Chinmay-Epili&theme=tokyonight" alt="Repositories by Language">
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Chinmay-Epili&theme=tokyonight" alt="Most Used Languages">
 
-## 🐍 My Contribution Journey
+  <br><br>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Chinmay-Epili/Chinmay-Epili/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%">
-</p>
+  <img width="70%" src="https://streak-stats.demolab.com?user=Chinmay-Epili&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=9B59B6&currStreakLabel=00E5FF" alt="GitHub Streak">
 
-<p align="center">
-  <em>Every contribution represents another step in my learning journey.</em>
-</p>
+</div>
 
 ---
 
-<!-- ==================== BEYOND CODING ==================== -->
+## `05` — CONTRIBUTION ACTIVITY
 
-## 🎮 Beyond Coding
+<div align="center">
 
-When I'm not exploring code, I enjoy:
+  <img width="100%" src="https://raw.githubusercontent.com/Chinmay-Epili/Chinmay-Epili/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation">
 
-- 🎮 Gaming and discovering new games.
-- 🌌 Exploring technology and digital experiences.
-- 💡 Brainstorming creative project ideas.
-- 📚 Learning new skills and concepts.
-- 🚀 Experimenting with innovative ideas.
+  <br>
+
+  <i>Every contribution is another step forward.</i>
+
+</div>
 
 ---
 
-<!-- ==================== CONNECT ==================== -->
+## `06` — BEYOND THE TERMINAL
 
-## 🌐 Let's Connect!
+Not everything happens inside a code editor.
 
-<p align="center">
+| INTEREST | DESCRIPTION |
+|---|---|
+| Gaming | Exploring games and virtual worlds |
+| Technology | Discovering new innovations |
+| Creativity | Developing unique project ideas |
+| Learning | Continuously expanding my knowledge |
+
+---
+
+## `07` — FIND ME ONLINE
+
+<div align="center">
+
   <a href="https://github.com/Chinmay-Epili">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF">
   </a>
+
   <a href="https://www.linkedin.com/in/chinmay-epili-10b134428">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF">
   </a>
+
   <a href="https://www.instagram.com/Chinmay_E01/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+    <img src="https://img.shields.io/badge/INSTAGRAM-0D1117?style=for-the-badge&logo=instagram&logoColor=9B59B6">
   </a>
-</p>
+
+</div>
 
 ---
 
-<!-- ==================== MOTTO ==================== -->
+<div align="center">
 
-## ⚡ My Motto
+  <h2>THE MINDSET</h2>
 
-<p align="center">
-  <em>"Great things are done by a series of small things brought together."</em>
-</p>
+  <h3>LEARN WITHOUT LIMITS.</h3>
+  <h3>BUILD WITHOUT FEAR.</h3>
+  <h3>GROW WITHOUT STOPPING.</h3>
 
-<h3 align="center">
-  ⭐ KEEP LEARNING • KEEP BUILDING • KEEP GROWING ⭐
-</h3>
+  <br>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:6C63FF,100:9B59B6&height=100&section=footer" width="100%" alt="Neon Footer">
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:6C63FF,100:9B59B6&height=120&section=footer" width="100%" alt="Footer">
 
-<!-- END OF README -->
+  <sub>Designed with curiosity by CHINMAY EPILI</sub>
+
+</div>
+
+<!-- END -->
+

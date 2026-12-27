@@ -1,28 +1,22 @@
-<!-- 🎮 PROFILE BANNER --><p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Chinmay Epili Gaming Developer Banner" />
-</p><!-- ⌨️ TYPING ANIMATION --><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Chinmay+Epili!;Aspiring+Developer+%F0%9F%9A%80;Learning+Something+New+Every+Day+%F0%9F%93%9A;Code+%7C+Game+%7C+Create+%F0%9F%8E%AE" alt="Typing introduction" />
-</p><h2 align="center">👾 Welcome to My Digital World!</h2><p align="center">
-  A curious mind exploring technology, coding and creativity.
-  <br/>
-  Learning today, building tomorrow!
-</p>---
+"Profile Banner" (assets/profile-banner.png)
 
-🧑‍💻 About Me
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Chinmay+Epili!;Aspiring+Developer+%F0%9F%9A%80;Learning+Something+New+Every+Day;Code+%7C+Game+%7C+Create+%F0%9F%8E%AE" alt="Typing animation" />
+</p><h2 align="center">👾 Welcome to My Digital World!</h2><p align="center">A curious mind exploring technology, coding and creativity.</p>🧑‍💻 About Me
 
 - 👋 I'm CHINMAY EPILI.
-- 🌱 Currently learning programming and exploring development.
-- 💡 Interested in technology, innovation and problem-solving.
+- 🌱 Currently learning programming and development.
+- 💡 Interested in technology and problem-solving.
 - 🎮 Gaming enthusiast.
 - 🚀 Exploring new skills and possibilities.
-- 🎯 Dreaming big and improving every day.
+- 🎯 Improving myself every day.
 
 🎯 Currently Learning
 
-📚 Programming Fundamentals
-💻 Software & Technology
-🧠 Problem Solving
-🚀 Development Skills
+- 📚 Programming fundamentals
+- 💻 Software and technology
+- 🧠 Problem-solving
+- 🚀 Development skills
 
 🛠️ My Tech Journey
 
@@ -39,15 +33,15 @@ More skills and projects coming soon!
 - 💡 Discovering new ideas
 - 📖 Learning something interesting
 
----
-
 🐍 My GitHub Contribution Journey
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Chinmay-Epili/Chinmay-Epili/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
-</p>---
+My contribution snake is coming soon!
 
-🌐 Connect With Me
+<!-- Uncomment the image below after the GitHub Actions workflow succeeds.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Chinmay-Epili/Chinmay-Epili/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+</p>
+-->🌐 Connect With Me
 
 <p align="center">
   <a href="https://github.com/Chinmay-Epili">
@@ -59,10 +53,4 @@ More skills and projects coming soon!
   <a href="https://www.instagram.com/Chinmay_E01/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-</p>---
-
-<h3 align="center">⚡ MY MOTTO</h3><p align="center">
-  <i>"Great things are done by a series of small things brought together."</i>
-</p><h3 align="center">
-  ⭐ KEEP LEARNING • KEEP BUILDING • KEEP GROWING ⭐
-</h3>
+</p><h2 align="center">⚡ MY MOTTO</h2><p align="center"><i>"Great things are done by a series of small things brought together."</i></p><h3 align="center">⭐ KEEP LEARNING • KEEP BUILDING • KEEP GROWING ⭐</h3>
